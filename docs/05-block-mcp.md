@@ -1,7 +1,7 @@
 ---
 id: mcp
 title: Работа с блоками через MCP
-status: draft
+status: review
 version: 26.1220.1516
 tags: [ blocks, mcp, examples ]
 ---
