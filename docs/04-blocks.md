@@ -1,8 +1,8 @@
 ---
 id: untitled
 title: Смысловые блоки
-status: draft
-version: 26.1220.1515
+status: review
+version: 26.1220.1516
 tags: [ blocks, markdown, design ]
 ---
 
