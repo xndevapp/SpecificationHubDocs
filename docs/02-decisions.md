@@ -1,7 +1,7 @@
 ---
 id: decisions
 title: Решения о продукте
-status: stable
+status: review
 version: 26.1220.1516
 tags: [ workflow, review ]
 ---
